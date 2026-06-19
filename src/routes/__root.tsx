@@ -18,7 +18,10 @@ export const Route = createRootRoute({
       { title: 'Kiosk Creator Toolkit' },
       { name: 'description', content: '面向创作者的 Sui Kiosk 管理工具：配置转售规则、版税、白名单和 Transfer Policy' },
     ],
-    links: [{ rel: 'stylesheet', href: appCss }],
+    links: [
+      { rel: 'stylesheet', href: appCss },
+      { rel: 'icon', href: '/logo.svg', type: 'image/svg+xml' },
+    ],
   }),
   shellComponent: RootDocument,
 })
